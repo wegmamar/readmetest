@@ -7,7 +7,7 @@ _Title_
 Version: _V1.0_
 
 
-## Contributor information
+## Contributor/Authorship information
   Name:
   
   Role/Function:
@@ -19,6 +19,15 @@ Version: _V1.0_
   Email:
 
   _repeat if necessary for multiple authors_
+
+### Corresponding Author / Point of Contact
+
+  Name:
+
+  Address:
+  
+  Email:
+
       
 ## Date of data collection
 _single date, range, approximate date. Suggested format YYYY-MM-DD_
@@ -31,6 +40,10 @@ _where was data collected? E.g., site information, site name, latitude, longitud
 * _keyword_
 * _keyword_
 * _keyword_
+
+## Language of your dataset
+
+_English_
 
 ## Information about funding sources that supported the collection of the data
 
@@ -49,7 +62,7 @@ _if possible, use DOI_
 ## Licenses/restrictions placed on the data
 _at minimum mention your selected license here_
 
-_for recommendations see this website that sets the rules for CLIM+
+_for recommendations see this website that sets the rules for CLIM+_
 
 _preferably point towards a license with an URL or add a LICENSE.md file_
 
@@ -83,7 +96,7 @@ _create a list of all files, for example according to the following scheme_
 * _Short description:_
 * _Date of creation:_
 
-### Relationship between files:
+### Relationship between files outlined above
 
 ## Changes to previous version
 
@@ -91,32 +104,36 @@ _not needed for first version_
 
 # METHODOLOGICAL INFORMATION
 
-## Description of methods used for collection/generation of data: 
+## Description of methods used for collection/generation of data
 
 _if possible point towards code, protocols, LIMs, etc._
 
-## Methods for processing the data: 
+## Methods for processing the data 
 
 _if possible point towards code, protocols, LIMs, etc._
 
-## Instrument- or software-specific information needed to interpret the data:
+## Instrument- or software-specific information needed to interpret the data
 
 _If possible point towards persistent identifiers for instruments_
 
-## Standards and calibration information:
+## Standards and calibration information
 
-## Environmental/experimental conditions:
+## Environmental/experimental conditions
 
-## Describe any quality-assurance procedures performed on the data:
+## Describe any quality-assurance procedures performed on the data
 
-## People involved with sample collection, processing, analysis and/or submission:
+## People involved with sample collection, processing, analysis and/or submission
 
-# DATA-SPECIFIC INFORMATION FOR: [FILENAME]
+_Everyone that is not covered in the authorship_
+
+# DATA-SPECIFIC INFORMATION FOR: [FILENAME] or [COLLECTION]
 
 _If your data contain variables, codes or abbreviations (e.g., tabular data) you may need to explain 
 them. For example, describe the number of variables and cases/rows, create a list of all your variables 
-with variable name, description of the variable and labels value.
+with variable name, description of the variable and labels value. If possible and not stored in your data format, create a metadata file that collects this information at one place. 
 Create sections for each dataset (or file if appropriate) included_
+
+_This is also to place to report bugs, missing dat and communicate noteworthy peculiarities in your data_
 
 _1. Number of variables:_
 
@@ -128,7 +145,7 @@ _4. Missing data codes: <listing code/symbol and its definition>_
 
 _5. Specialized formats of other abbreviations used_
 
-# Authorship of README.md
+# Authorship of this README.md
 
 _This DATASETNAMEreadme.md file was generated on [YYYYMMDD] by [Name]_
 	
