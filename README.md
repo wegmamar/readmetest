@@ -1,3 +1,11 @@
+_cursive text can be deleted or replaced_
+
+_⚠️ indicates chapters that are obligatory_
+
+_all other chapters can be deleted and/or modified to fit the data set_
+
+_maybe funding information needs to be NOT cursive_
+
 # GENERAL INFORMATION
 
 ## ⚠️ Title of dataset
