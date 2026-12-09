@@ -1,66 +1,74 @@
 # GENERAL INFORMATION
 
-## Title of dataset:
+## Title of dataset
 
 _Title_
 
 Version: _V1.0_
 
 
-## Contributor information: 
-  _Name:_
+## Contributor information
+  Name:
   
-  _Role/Function:_
+  Role/Function:
   
-  _Institution:_
+  Institution:
   
-  _Address:_
+  Address:
   
-  _Email:_
+  Email:
+
+  _repeat if necessary for multiple authors_
       
-## Date of data collection: 
+## Date of data collection
 _single date, range, approximate date. Suggested format YYYY-MM-DD_
 
-## Geographic location and/or extent of data collection:
+## Geographic location and/or extent of data collection
 _where was data collected? E.g., site information, site name, latitude, longitude, elevation_
 
-## Keywords describing the subject of your dataset:
+## Keywords describing the subject of your dataset
 
 * _keyword_
 * _keyword_
 * _keyword_
 
-## Information about funding sources that supported the collection of the data:
+## Information about funding sources that supported the collection of the data
 
 Funding agency name: _Swiss National Science Foundation_
 
 Project: _National Centre of Competence in Research "CLIM+ Climate Extremes and Society: Strengthening Resilience"_
 
-Grant number:
-
+Grant number: _51AU-0_229306_
 
 # SHARING/ACCESS INFORMATION
-## Licenses/restrictions placed on the data:
-_at minimum mention your data here_
+
+## Persistent Identifier of this data set
+
+_if possible, use DOI_
+
+## Licenses/restrictions placed on the data
+_at minimum mention your selected license here_
+
+_for recommendations see this website that sets the rules for CLIM+
 
 _preferably point towards a license with an URL or add a LICENSE.md file_
 
-## Links to publications that cite or use the data: 
+## Links to publications that cite or use the data
 
 _if possible, use DOI_
 
-## Links to other publicly accessible locations of the data: 
+## Links to other publicly accessible locations of the data
 
 _if possible, use DOI_
 
-## Links/relationships to additional data sets: 
+## Links/relationships to additional data sets
 
 _if possible, use DOI_
 
 ## Was data derived from another source? yes/no. 
 _If yes, list source(s). If possible, use DOI_
 
-## Recommended citation for this dataset: 
+## Recommended citation for this dataset 
 
 _At minimum, add a citation manually. If possible, point towards a .cff or .bib file_
 
@@ -75,26 +83,25 @@ _create a list of all files, for example according to the following scheme_
 * _Short description:_
 * _Date of creation:_
 
-## Relationship between files:
+### Relationship between files:
 
-## Are there multiple versions of the dataset? yes/no
-<If yes: list versions and copy the following for each file that was updated>:
-	Name of file that was updated <with Identifier (E.g., DOI), if existing>:
-	Why was the file updated?
-	When was the file updated?
+## Changes to previous version
 
-
+_not needed for first version_
 
 # METHODOLOGICAL INFORMATION
 
 ## Description of methods used for collection/generation of data: 
-<Include links or references to publications or other documentation containing experimental design or 
-protocols used in data collection>
+
+_if possible point towards code, protocols, LIMs, etc._
 
 ## Methods for processing the data: 
-<describe how the submitted data were generated from the raw or collected data>
+
+_if possible point towards code, protocols, LIMs, etc._
 
 ## Instrument- or software-specific information needed to interpret the data:
+
+_If possible point towards persistent identifiers for instruments_
 
 ## Standards and calibration information:
 
@@ -104,7 +111,6 @@ protocols used in data collection>
 
 ## People involved with sample collection, processing, analysis and/or submission:
 
-
 # DATA-SPECIFIC INFORMATION FOR: [FILENAME]
 
 _If your data contain variables, codes or abbreviations (e.g., tabular data) you may need to explain 
@@ -112,13 +118,17 @@ them. For example, describe the number of variables and cases/rows, create a lis
 with variable name, description of the variable and labels value.
 Create sections for each dataset (or file if appropriate) included_
 
-1. Number of variables:
+_1. Number of variables:_
 
-2. Number of cases/rows:
+_2. Number of cases/rows:_
 
-3. Variable List <with variable name, description of the variable and value labels if appropriate>
+_3. Variable List <with variable name, description of the variable and value labels if appropriate>_
 
-4. Missing data codes: <listing code/symbol and its definition>
+_4. Missing data codes: <listing code/symbol and its definition>_
 
-5. Specialized formats of other abbreviations used
+_5. Specialized formats of other abbreviations used_
+
+# Authorship of README.md
+
+_This DATASETNAMEreadme.md file was generated on [YYYYMMDD] by [Name]_
 	
