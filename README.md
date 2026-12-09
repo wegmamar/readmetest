@@ -1,13 +1,13 @@
 # GENERAL INFORMATION
 
-## Title of dataset
+## ⚠️ Title of dataset
 
 _Title_
 
 Version: _V1.0_
 
 
-## Contributor/Authorship information
+## ⚠️ Contributor/Authorship information
   Name:
   
   Role/Function:
@@ -18,9 +18,11 @@ Version: _V1.0_
   
   Email:
 
+  ORCID: 
+
   _repeat if necessary for multiple authors_
 
-### Corresponding Author / Point of Contact
+### ⚠️ Corresponding Author / Point of Contact
 
   Name:
 
@@ -29,10 +31,10 @@ Version: _V1.0_
   Email:
 
       
-## Date of data collection
+## ⚠️ Date of data collection
 _single date, range, approximate date. Suggested format YYYY-MM-DD_
 
-## Geographic location and/or extent of data collection
+## ⚠️ Geographic location and/or extent of data collection
 _where was data collected? E.g., site information, site name, latitude, longitude, elevation_
 
 ## Keywords describing the subject of your dataset
@@ -45,7 +47,7 @@ _where was data collected? E.g., site information, site name, latitude, longitud
 
 _English_
 
-## Information about funding sources that supported the collection of the data
+## ⚠️ Information about funding sources that supported the collection of the data
 
 Funding agency name: _Swiss National Science Foundation_
 
@@ -55,18 +57,18 @@ Grant number: _51AU-0_229306_
 
 # SHARING/ACCESS INFORMATION
 
-## Persistent Identifier of this data set
+## ⚠️ Persistent Identifier of this data set
 
 _if possible, use DOI_
 
-## Licenses/restrictions placed on the data
+## ⚠️ Licenses/restrictions placed on the data
 _at minimum mention your selected license here_
 
 _for recommendations see this website that sets the rules for CLIM+_
 
 _preferably point towards a license with an URL or add a LICENSE.md file_
 
-## Links to publications that cite or use the data
+## ⚠️ Links to publications that cite or use the data
 
 _if possible, use DOI_
 
@@ -81,7 +83,7 @@ _if possible, use DOI_
 ## Was data derived from another source? yes/no. 
 _If yes, list source(s). If possible, use DOI_
 
-## Recommended citation for this dataset 
+## ⚠️ Recommended citation for this dataset 
 
 _At minimum, add a citation manually. If possible, point towards a .cff or .bib file_
 
@@ -112,7 +114,7 @@ _if possible point towards code, protocols, LIMs, etc._
 
 _if possible point towards code, protocols, LIMs, etc._
 
-## Instrument- or software-specific information needed to interpret the data
+## ⚠️ Instrument- or software-specific information needed to interpret the data
 
 _If possible point towards persistent identifiers for instruments_
 
@@ -133,7 +135,7 @@ them. For example, describe the number of variables and cases/rows, create a lis
 with variable name, description of the variable and labels value. If possible and not stored in your data format, create a metadata file that collects this information at one place. 
 Create sections for each dataset (or file if appropriate) included_
 
-_This is also to place to report bugs, missing dat and communicate noteworthy peculiarities in your data_
+_This is also the place to report bugs, missing data and communicate noteworthy peculiarities in your data_
 
 _1. Number of variables:_
 
@@ -145,7 +147,7 @@ _4. Missing data codes: <listing code/symbol and its definition>_
 
 _5. Specialized formats of other abbreviations used_
 
-# Authorship of this README.md
+# ⚠️ Authorship of this README.md
 
 _This DATASETNAMEreadme.md file was generated on [YYYYMMDD] by [Name]_
 	
