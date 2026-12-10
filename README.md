@@ -70,11 +70,15 @@ Grant number: _51AU-0_229306_
 _if possible, use DOI_
 
 ## ⚠️ Licenses/restrictions placed on the data
-_at minimum mention your selected license here_
+_if data then:_
 
-_for recommendations see this website that sets the rules for CLIM+_
+This work is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
 
-_preferably point towards a license with an URL or add a LICENSE.md file_
+_if software then:_
+
+<a href="LICENSE">
+  <img src="https://img.shields.io/badge/license-BSD--3--Clause-blue?style=flat-square" alt="License: BSD-3-Clause">
+</a>
 
 ## ⚠️ Links to publications that cite or use the data
 
