@@ -81,6 +81,8 @@ _if software then:_
   <img src="https://img.shields.io/badge/license-BSD--3--Clause-blue?style=flat-square" alt="License: BSD-3-Clause">
 </a>
 
+[![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
+
 ## ⚠️ Links to publications that cite or use the data
 
 _if possible, use DOI_
